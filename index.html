@@ -1021,7 +1021,7 @@
     .ibs-clients-track {
       display: flex;
       width: max-content;
-      animation: ibs-clients-scroll 32s linear infinite;
+      animation: ibs-clients-scroll 60s linear infinite;
     }
     .ibs-clients-set {
       display: flex;
@@ -1041,7 +1041,8 @@
     }
     .ibs-client-tile {
       flex: 0 0 auto;
-      width: 180px;
+      width: auto;
+      min-width: 110px;
       height: 96px;
       background: #fff;
       border: 1px solid var(--border);
@@ -1049,27 +1050,22 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 14px;
+      padding: 10px 20px;
     }
     .ibs-client-tile img {
       display: block;
-      max-width: 100%;
-      max-height: 100%;
+      height: 100%;
+      width: auto;
+      max-width: 320px;
       object-fit: contain;
-    }
-    .ibs-client-tile.ibs-client-text {
-      background: #0f2a43;
-      color: #fff;
-      font-size: 15px;
-      font-weight: 600;
-      line-height: 1.35;
-      text-align: center;
-      padding: 12px;
     }
     @media (max-width: 640px) {
       .ibs-client-tile {
-        width: 140px;
         height: 80px;
+        padding: 8px 16px;
+      }
+      .ibs-client-tile img {
+        max-width: 240px;
       }
     }
     /* TESTIMONIALS */
@@ -2866,7 +2862,6 @@
             <div class="ibs-client-tile"><img src="/assets/clients/pakistan-army.webp" alt="Pakistan Army logo" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/pakistan-air-force.webp" alt="Pakistan Air Force logo" width="600" height="807" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/pakistan-navy.webp" alt="Pakistan Navy logo" width="600" height="592" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text">KANUPP</div>
             <div class="ibs-client-tile"><img src="/assets/clients/bahria-town.webp" alt="Bahria Town logo" width="600" height="250" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/jcl-naya-nazimabad.webp" alt="JCL - Naya Nazimabad logo" width="600" height="205" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/gul-ahmed-textile-mills.webp" alt="Gul Ahmed Textile Mills logo" width="501" height="213" loading="lazy" decoding="async"></div>
@@ -2880,16 +2875,9 @@
             <div class="ibs-client-tile"><img src="/assets/clients/universal-packaging.webp" alt="Universal Packaging Pvt. Ltd. logo" width="394" height="100" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/shahnawaz-group.webp" alt="Shahnawaz Group logo" width="600" height="218" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/emaar.webp" alt="Emaar logo" width="600" height="300" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text">Al-Shafi Enterprises</div>
             <div class="ibs-client-tile"><img src="/assets/clients/romi-builders.webp" alt="Romi Builders logo" width="512" height="512" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text">GM Lakhani</div>
-            <div class="ibs-client-tile ibs-client-text">Sum Sum Builders</div>
-            <div class="ibs-client-tile ibs-client-text">Abaseen Construction</div>
             <div class="ibs-client-tile"><img src="/assets/clients/byd-gharo.webp" alt="BYD - Gharo logo" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/aa-builders-developers.webp" alt="AA Builders & Developers logo" width="384" height="267" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text">Asia Industrial Park (HUB)</div>
-            <div class="ibs-client-tile ibs-client-text">Al-Tayyab Beauty (HUB)</div>
-            <div class="ibs-client-tile ibs-client-text">Arkkedian</div>
             <div class="ibs-client-tile"><img src="/assets/clients/saylani-welfare-trust.webp" alt="Saylani Welfare Trust logo" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/al-karam-towels.webp" alt="Al-Karam Towels logo" width="600" height="127" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile"><img src="/assets/clients/prism-estate-builders.webp" alt="Prism Estate & Builders logo" width="600" height="600" loading="lazy" decoding="async"></div>
@@ -2903,7 +2891,6 @@
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/pakistan-army.webp" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/pakistan-air-force.webp" width="600" height="807" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/pakistan-navy.webp" width="600" height="592" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">KANUPP</div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/bahria-town.webp" width="600" height="250" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/jcl-naya-nazimabad.webp" width="600" height="205" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/gul-ahmed-textile-mills.webp" width="501" height="213" loading="lazy" decoding="async"></div>
@@ -2917,16 +2904,9 @@
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/universal-packaging.webp" width="394" height="100" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/shahnawaz-group.webp" width="600" height="218" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/emaar.webp" width="600" height="300" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Al-Shafi Enterprises</div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/romi-builders.webp" width="512" height="512" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">GM Lakhani</div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Sum Sum Builders</div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Abaseen Construction</div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/byd-gharo.webp" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/aa-builders-developers.webp" width="384" height="267" loading="lazy" decoding="async"></div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Asia Industrial Park (HUB)</div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Al-Tayyab Beauty (HUB)</div>
-            <div class="ibs-client-tile ibs-client-text" aria-hidden="true">Arkkedian</div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/saylani-welfare-trust.webp" width="600" height="600" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/al-karam-towels.webp" width="600" height="127" loading="lazy" decoding="async"></div>
             <div class="ibs-client-tile" aria-hidden="true"><img src="/assets/clients/prism-estate-builders.webp" width="600" height="600" loading="lazy" decoding="async"></div>
