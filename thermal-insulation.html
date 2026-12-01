@@ -1482,6 +1482,7 @@
             const img = slides[index]?.querySelector("img");
             if (img && img.dataset.src && !img.getAttribute("src")) {
               img.src = img.dataset.src;
+              if (img.dataset.srcset) img.srcset = img.dataset.srcset;
             }
           };
 
@@ -1686,7 +1687,7 @@
             );
           }
 
-          fullWidth();
+          requestAnimationFrame(() => requestAnimationFrame(fullWidth));
 
           if (controls) controls.hidden = false;
           if (prev) prev.hidden = false;

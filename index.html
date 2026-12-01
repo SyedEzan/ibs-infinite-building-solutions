@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f2a43">
-  <link rel="preload" as="image" href="/assets/ibs/peb-shed-hero.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/ibs/peb-shed-hero.webp" imagesrcset="/assets/ibs/peb-shed-hero-800.webp 800w, /assets/ibs/peb-shed-hero.webp 1200w" imagesizes="100vw" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-400.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-700.woff2" crossorigin>
   <meta name="google-site-verification" content="CVkDJ6BADHwIsl0Rh2WuUcN5YRenYek3nQUSVQ0n6wc" />
@@ -1021,6 +1021,7 @@
     .ibs-clients-track {
       display: flex;
       width: max-content;
+      will-change: transform;
       animation: ibs-clients-scroll 120s linear infinite;
     }
     .ibs-clients-set {
@@ -1952,19 +1953,19 @@
     <section class="ibs-f-hero" data-ibs-final-hero aria-labelledby="ibs-hero-title">
       <div class="ibs-f-backgrounds" aria-hidden="true">
         <div class="ibs-f-slide is-active">
-          <img src="/assets/ibs/peb-shed-hero.webp" alt="IBS worker applying grey waterproof coating with a roller on a PEB shed metal roof in Karachi" width="1200" height="670" fetchpriority="high" decoding="async" style="--image-position: center 12%;">
+          <img src="/assets/ibs/peb-shed-hero.webp" srcset="/assets/ibs/peb-shed-hero-800.webp 800w, /assets/ibs/peb-shed-hero.webp 1200w" sizes="100vw" alt="IBS worker applying grey waterproof coating with a roller on a PEB shed metal roof in Karachi" width="1200" height="670" fetchpriority="high" decoding="async" style="--image-position: center 12%;">
         </div>
         <div class="ibs-f-slide">
-          <img data-src="/assets/waterproofing-roof.webp" alt="Roof waterproofing work in Karachi" width="1200" height="666" decoding="async">
+          <img data-src="/assets/waterproofing-roof.webp" data-srcset="/assets/waterproofing-roof-800.webp 800w, /assets/waterproofing-roof.webp 1200w" sizes="100vw" alt="Roof waterproofing work in Karachi" width="1200" height="666" decoding="async">
         </div>
         <div class="ibs-f-slide">
-          <img data-src="/assets/waterproofing-tank.webp" alt="Water tank waterproofing in Karachi" width="1200" height="666" decoding="async" style="--image-position: center 45%;">
+          <img data-src="/assets/waterproofing-tank.webp" data-srcset="/assets/waterproofing-tank-800.webp 800w, /assets/waterproofing-tank.webp 1200w" sizes="100vw" alt="Water tank waterproofing in Karachi" width="1200" height="666" decoding="async" style="--image-position: center 45%;">
         </div>
         <div class="ibs-f-slide">
-          <img data-src="/assets/waterproofing-washroom.webp" alt="Washroom waterproofing in Karachi" width="1200" height="666" decoding="async">
+          <img data-src="/assets/waterproofing-washroom.webp" data-srcset="/assets/waterproofing-washroom-800.webp 800w, /assets/waterproofing-washroom.webp 1200w" sizes="100vw" alt="Washroom waterproofing in Karachi" width="1200" height="666" decoding="async">
         </div>
         <div class="ibs-f-slide">
-          <img data-src="/assets/waterproofing-basement.webp" alt="Basement waterproofing in Karachi" width="1200" height="666" decoding="async">
+          <img data-src="/assets/waterproofing-basement.webp" data-srcset="/assets/waterproofing-basement-800.webp 800w, /assets/waterproofing-basement.webp 1200w" sizes="100vw" alt="Basement waterproofing in Karachi" width="1200" height="666" decoding="async">
         </div>
       </div>
       <div class="ibs-f-hero-shade" aria-hidden="true"></div>
@@ -2236,7 +2237,7 @@
         <div class="ibsx-grid">
           <article class="ibsx-card">
             <div class="ibsx-photo">
-              <img src="/assets/waterproofing-roof.webp" width="1200" height="666" alt="Roof waterproofing work in Karachi" loading="lazy" decoding="async">
+              <img src="/assets/waterproofing-roof.webp" srcset="/assets/waterproofing-roof-800.webp 800w, /assets/waterproofing-roof.webp 1200w" sizes="100vw" width="1200" height="666" alt="Roof waterproofing work in Karachi" loading="lazy" decoding="async">
               <span class="ibsx-bar" aria-hidden="true"></span>
               <span class="ibsx-chip"><img src="/assets/waterproofing%20logo.webp" alt="Waterproofing logo" width="163" height="131" loading="lazy" decoding="async"></span>
             </div>
@@ -2248,7 +2249,7 @@
           </article>
           <article class="ibsx-card">
             <div class="ibsx-photo">
-              <img src="/assets/termite-barrier-spray.webp" width="1000" height="555" alt="Worker spraying a chemical barrier along the base of an exterior building wall in Karachi" loading="lazy" decoding="async">
+              <img src="/assets/termite-barrier-spray.webp" srcset="/assets/termite-barrier-spray-800.webp 800w, /assets/termite-barrier-spray.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="555" alt="Worker spraying a chemical barrier along the base of an exterior building wall in Karachi" loading="lazy" decoding="async">
               <span class="ibsx-bar" aria-hidden="true"></span>
               <span class="ibsx-chip"><img src="/assets/TermiteProofinglogo.webp" alt="Termite Proofing logo" width="80" height="80" loading="lazy" decoding="async"></span>
             </div>
@@ -2260,7 +2261,7 @@
           </article>
           <article class="ibsx-card">
             <div class="ibsx-photo">
-              <img src="/assets/thermal-roof-install.webp" width="1000" height="555" alt="Pink XPS insulation boards laid on a flat roof" loading="lazy" decoding="async">
+              <img src="/assets/thermal-roof-install.webp" srcset="/assets/thermal-roof-install-800.webp 800w, /assets/thermal-roof-install.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="555" alt="Pink XPS insulation boards laid on a flat roof" loading="lazy" decoding="async">
               <span class="ibsx-bar" aria-hidden="true"></span>
               <span class="ibsx-chip"><img src="/assets/Insugreenlogo.webp" alt="INSUGREEN logo" width="80" height="80" loading="lazy" decoding="async"></span>
             </div>
@@ -2272,7 +2273,7 @@
           </article>
           <article class="ibsx-card">
             <div class="ibsx-photo">
-              <img src="/assets/pest-kitchen-spray.webp" width="1384" height="768" alt="Pest control worker spraying pesticide treatment under a kitchen counter in a Karachi home" loading="lazy" decoding="async">
+              <img src="/assets/pest-kitchen-spray.webp" srcset="/assets/pest-kitchen-spray-800.webp 800w, /assets/pest-kitchen-spray.webp 1384w" sizes="(max-width: 640px) 92vw, 1384px" width="1384" height="768" alt="Pest control worker spraying pesticide treatment under a kitchen counter in a Karachi home" loading="lazy" decoding="async">
               <span class="ibsx-bar" aria-hidden="true"></span>
               <span class="ibsx-chip"><img src="/assets/Pest%20Control%20logo.webp" alt="Pest Control logo" width="80" height="67" loading="lazy" decoding="async"></span>
             </div>
@@ -2305,7 +2306,7 @@
           <!-- ROOF LEAKS -->
           <article class="prob-row">
             <div class="prob-photo">
-              <img src="/assets/problem-roof-leak.webp" width="1000" height="666" alt="Water stains on a ceiling caused by a roof leak" loading="lazy" decoding="async">
+              <img src="/assets/problem-roof-leak.webp" srcset="/assets/problem-roof-leak-800.webp 800w, /assets/problem-roof-leak.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666" alt="Water stains on a ceiling caused by a roof leak" loading="lazy" decoding="async">
             </div>
             <div class="prob-body">
               <span class="prob-num" aria-hidden="true">01</span>
@@ -2321,7 +2322,7 @@
           <!-- DAMP WALLS -->
           <article class="prob-row flip">
             <div class="prob-photo">
-              <img src="/assets/problem-damp-wall.webp" width="1000" height="666" alt="Severe water damage and mould on an interior wall" loading="lazy" decoding="async">
+              <img src="/assets/problem-damp-wall.webp" srcset="/assets/problem-damp-wall-800.webp 800w, /assets/problem-damp-wall.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666" alt="Severe water damage and mould on an interior wall" loading="lazy" decoding="async">
             </div>
             <div class="prob-body">
               <span class="prob-num" aria-hidden="true">02</span>
@@ -2337,7 +2338,7 @@
           <!-- BATHROOM & TANK LEAKS -->
           <article class="prob-row">
             <div class="prob-photo">
-              <img src="/assets/problem-bathroom-leak.webp" width="1000" height="666" alt="Damp water stains in a tiled bathroom corner" loading="lazy" decoding="async">
+              <img src="/assets/problem-bathroom-leak.webp" srcset="/assets/problem-bathroom-leak-800.webp 800w, /assets/problem-bathroom-leak.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666" alt="Damp water stains in a tiled bathroom corner" loading="lazy" decoding="async">
             </div>
             <div class="prob-body">
               <span class="prob-num" aria-hidden="true">03</span>
@@ -2353,7 +2354,7 @@
           <!-- TERMITE DAMAGE -->
           <article class="prob-row flip">
             <div class="prob-photo">
-              <img src="/assets/problem-termite-damage.webp" width="1000" height="666" alt="Wooden beam heavily damaged by termites, with live termites and mud tubes" loading="lazy" decoding="async">
+              <img src="/assets/problem-termite-damage.webp" srcset="/assets/problem-termite-damage-800.webp 800w, /assets/problem-termite-damage.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666" alt="Wooden beam heavily damaged by termites, with live termites and mud tubes" loading="lazy" decoding="async">
             </div>
             <div class="prob-body">
               <span class="prob-num" aria-hidden="true">04</span>
@@ -2369,7 +2370,7 @@
           <!-- HEAT -->
           <article class="prob-row">
             <div class="prob-photo">
-              <img src="/assets/problem-heat.webp" width="1000" height="500" alt="A roof under a bright hot sun overheating in summer" loading="lazy" decoding="async">
+              <img src="/assets/problem-heat.webp" srcset="/assets/problem-heat-800.webp 800w, /assets/problem-heat.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="500" alt="A roof under a bright hot sun overheating in summer" loading="lazy" decoding="async">
             </div>
             <div class="prob-body">
               <span class="prob-num" aria-hidden="true">05</span>
@@ -2423,7 +2424,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-monsoon-rain.webp" width="1000" height="562"
+                src="/assets/cause-monsoon-rain.webp" srcset="/assets/cause-monsoon-rain-800.webp 800w, /assets/cause-monsoon-rain.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="562"
                 alt="Heavy monsoon rain falling off a building roof"
                 loading="lazy"
                 decoding="async"
@@ -2438,7 +2439,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-roof-seepage.webp" width="1000" height="626"
+                src="/assets/cause-roof-seepage.webp" srcset="/assets/cause-roof-seepage-800.webp 800w, /assets/cause-roof-seepage.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="626"
                 alt="Brown water stain spreading across a ceiling"
                 loading="lazy"
                 decoding="async"
@@ -2453,7 +2454,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-rising-damp.webp" width="1000" height="666"
+                src="/assets/cause-rising-damp.webp" srcset="/assets/cause-rising-damp-800.webp 800w, /assets/cause-rising-damp.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666"
                 alt="Damp damage and peeling paint at the base of a wall"
                 loading="lazy"
                 decoding="async"
@@ -2468,7 +2469,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-bathroom-tank-leaks.webp" width="1000" height="562"
+                src="/assets/cause-bathroom-tank-leaks.webp" srcset="/assets/cause-bathroom-tank-leaks-800.webp 800w, /assets/cause-bathroom-tank-leaks.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="562"
                 alt="A black water storage tank on a rooftop"
                 loading="lazy"
                 decoding="async"
@@ -2483,7 +2484,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-aging-buildings.webp" width="1000" height="666"
+                src="/assets/cause-aging-buildings.webp" srcset="/assets/cause-aging-buildings-800.webp 800w, /assets/cause-aging-buildings.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666"
                 alt="Cracked and peeling plaster on an aging building wall"
                 loading="lazy"
                 decoding="async"
@@ -2498,7 +2499,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/cause-poor-drainage.webp" width="1000" height="750"
+                src="/assets/cause-poor-drainage.webp" srcset="/assets/cause-poor-drainage-800.webp 800w, /assets/cause-poor-drainage.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="750"
                 alt="A roof gutter clogged with leaves and debris"
                 loading="lazy"
                 decoding="async"
@@ -2522,7 +2523,7 @@
             </p>
           </div>
           <img
-            src="/assets/karachi-problem-flood.webp" width="1000" height="800"
+            src="/assets/karachi-problem-flood.webp" srcset="/assets/karachi-problem-flood-800.webp 800w, /assets/karachi-problem-flood.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="800"
             alt="A city street flooded after heavy monsoon rain"
             loading="lazy"
             decoding="async"
@@ -2568,7 +2569,7 @@
         <div class="ibs-new-finder-card">
           <div class="ibs-new-finder-photo">
             <img
-              src="/assets/finder-roof-leak.webp" width="1000" height="562"
+              src="/assets/finder-roof-leak.webp" srcset="/assets/finder-roof-leak-800.webp 800w, /assets/finder-roof-leak.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="562"
               alt="A worker in a hard hat inspecting a damp patch on a flat roof in Karachi"
               loading="lazy"
               decoding="async"
@@ -2608,7 +2609,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/calendar-pre-monsoon.webp" width="1000" height="666"
+                src="/assets/calendar-pre-monsoon.webp" srcset="/assets/calendar-pre-monsoon-800.webp 800w, /assets/calendar-pre-monsoon.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666"
                 alt="A worker inspecting a roof"
                 loading="lazy"
                 decoding="async"
@@ -2625,7 +2626,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/calendar-monsoon.webp" width="1000" height="666"
+                src="/assets/calendar-monsoon.webp" srcset="/assets/calendar-monsoon-800.webp 800w, /assets/calendar-monsoon.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666"
                 alt="A worker in a hard hat checking a rooftop drain in heavy monsoon rain"
                 loading="lazy"
                 decoding="async"
@@ -2642,7 +2643,7 @@
           <article class="ibs-new-card">
             <div class="ibs-new-photo">
               <img
-                src="/assets/calendar-post-monsoon.webp" width="1000" height="666"
+                src="/assets/calendar-post-monsoon.webp" srcset="/assets/calendar-post-monsoon-800.webp 800w, /assets/calendar-post-monsoon.webp 1000w" sizes="(max-width: 640px) 92vw, 1000px" width="1000" height="666"
                 alt="A worker applying waterproofing coating"
                 loading="lazy"
                 decoding="async"
@@ -3405,6 +3406,7 @@
             const img = slides[index]?.querySelector("img");
             if (img && img.dataset.src && !img.getAttribute("src")) {
               img.src = img.dataset.src;
+              if (img.dataset.srcset) img.srcset = img.dataset.srcset;
             }
           };
 
@@ -3609,7 +3611,7 @@
             );
           }
 
-          fullWidth();
+          requestAnimationFrame(() => requestAnimationFrame(fullWidth));
 
           if (controls) controls.hidden = false;
           if (prev) prev.hidden = false;
